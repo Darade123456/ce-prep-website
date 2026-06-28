@@ -1,11 +1,10 @@
 # CE Prep - Computer Engineering Preparation Website
 
-A comprehensive, free computer engineering preparation platform built with responsive design and Google AdSense integration.
+A comprehensive, free computer engineering preparation platform built with responsive design 
 
 ## 📋 Overview
 
-CE Prep is a professional educational website providing high-quality preparation materials for computer engineering exams. The site features original content, best practices for monetization, and complete Google AdSense compliance.
-
+CE Prep is a professional educational website providing high-quality preparation materials for computer engineering exams.
 ## 📁 Project Structure
 
 ```
@@ -106,65 +105,6 @@ This website is designed to meet all Google AdSense requirements:
 - Educational use only
 - Limitation of liability
 
-## 🚀 Setup Instructions
-
-### Step 1: Get Google AdSense Account
-1. Visit [Google AdSense](https://www.google.com/adsense/start/)
-2. Sign in with your Google account
-3. Provide your website URL and details
-4. Wait for approval (usually 24-48 hours)
-
-### Step 2: Get Your Ad Code
-1. Once approved, go to your AdSense account
-2. Click on "Ads" → "Ad units" → "New ad unit"
-3. Create a new ad unit
-4. Copy your publisher ID and ad slot numbers
-
-### Step 3: Update Ad Code in HTML Files
-Replace the placeholder in all HTML files:
-
-```html
-<!-- Replace this -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-xxxxxxxxxxxxxxxx"></script>
-
-<!-- With your actual code -->
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-YOUR-PUBLISHER-ID"></script>
-```
-
-And update the ad units:
-
-```html
-<!-- Replace this -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-xxxxxxxxxxxxxxxx"
-     data-ad-slot="1234567890"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-
-<!-- With your actual slots -->
-<ins class="adsbygoogle"
-     style="display:block"
-     data-ad-client="ca-pub-YOUR-PUBLISHER-ID"
-     data-ad-slot="YOUR-AD-SLOT-ID"
-     data-ad-format="auto"
-     data-full-width-responsive="true"></ins>
-```
-
-### Step 4: Customize Content
-- Update contact information with your details
-- Add your own email addresses
-- Customize phone numbers
-- Update mailing address
-- Modify course descriptions as needed
-
-### Step 5: Deploy Website
-1. Upload all files to your hosting
-2. Ensure website is publicly accessible
-3. Test all links and functionality
-4. Verify ad display
-
-## 🎯 Best Practices for Success
 
 ### Content Guidelines
 ✅ DO:
@@ -195,47 +135,6 @@ And update the ad units:
 - Fast loading times
 - Accessible design
 
-## 📊 Monitoring and Optimization
-
-### Google Analytics Setup
-Add Google Analytics to track visitors:
-
-```html
-<!-- Add to <head> section -->
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-  gtag('config', 'G-XXXXXXXXXX');
-</script>
-```
-
-### AdSense Performance
-- Monitor CTR (Click-Through Rate)
-- Track earnings
-- Adjust ad placement based on performance
-- A/B test different ad formats
-
-## 🔧 Customization
-
-### Colors and Branding
-Edit the CSS variables in `style.css`:
-
-```css
-:root {
-    --primary-color: #2563eb;
-    --secondary-color: #1e40af;
-    --accent-color: #f59e0b;
-    /* ... other colors ... */
-}
-```
-
-### Content Updates
-- Update course descriptions in `courses.html`
-- Add new resources in `resources.html`
-- Update about information in `about.html`
-- Modify contact details in `contact.html`
 
 ## ⚖️ Legal Compliance
 
@@ -270,7 +169,6 @@ Edit the CSS variables in `style.css`:
 
 For questions about:
 - **Website Setup**: Check README.md
-- **AdSense**: Visit [Google AdSense Help](https://support.google.com/adsense)
 - **Content**: Update HTML files directly
 - **Hosting**: Contact your hosting provider
 
